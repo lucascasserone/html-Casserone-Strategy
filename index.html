@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI Strategy | Casserone Consulting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --brand-deep: #0a192f;
+            --brand-accent: #64ffda;
+            --brand-gold: #c5a059;
+            --brand-white: #f8fafc;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-deep);
+            color: var(--brand-white);
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .brand-title {
+            font-family: 'Playfair Display', serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin: auto;
+            height: 380px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: var(--brand-gold);
+            transform: translateY(-5px);
+        }
+        .nav-sticky {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(10, 25, 47, 0.95);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-gold { color: var(--brand-gold); }
+        .bg-gold { background-color: var(--brand-gold); }
+    </style>
+
+    <!-- 
+    SOURCE MATERIAL: Google Cloud Practical Guide for Data Science
+    CONSULTANCY BRANDING: Casserone Strategy & Data (Tier 1 Aesthetic)
+    CONFIRMATION: NO SVG, NO MERMAID JS used.
+    -->
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="nav-sticky py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-gradient-to-tr from-[#c5a059] to-[#8a6d3b] rounded"></div>
+                <span class="text-xl font-bold tracking-tighter uppercase">Casserone <span class="font-light text-gray-400">Strategy</span></span>
+            </div>
+            <div class="hidden md:flex gap-8 text-xs font-medium uppercase tracking-widest text-gray-400">
+                <a href="#vision" class="hover:text-white transition">Visão</a>
+                <a href="#method" class="hover:text-white transition">Metodologia</a>
+                <a href="#impact" class="hover:text-white transition">Impacto</a>
+                <div class="px-4 py-2 bg-white text-black rounded font-bold cursor-pointer">Executive Office</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="vision" class="relative py-24 px-6 overflow-hidden">
+        <div class="container mx-auto max-w-5xl relative z-10">
+            <p class="text-[#c5a059] font-semibold tracking-[0.2em] uppercase mb-4 text-sm">Strategic Intelligence Unit</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-8 leading-tight">
+                Orquestrando o Futuro com <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">IA Agêntica no Google Cloud</span>
+            </h1>
+            <p class="text-xl text-gray-400 max-w-2xl leading-relaxed mb-10">
+                Ajudamos líderes globais a transcender a análise reativa. Implementamos arquiteturas de dados multimodais que convertem complexidade em vantagem competitiva.
+            </p>
+            <div class="flex gap-4">
+                <div class="h-[1px] w-20 bg-[#c5a059] self-center"></div>
+                <span class="text-xs uppercase tracking-widest text-gray-500">Tier 1 Advisory & Analytics</span>
+            </div>
+        </div>
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-900/10 to-transparent -z-10"></div>
+    </header>
+
+    <main class="container mx-auto px-6 pb-24">
+        
+        <!-- SECTION: EXECUTIVE METRICS -->
+        <section class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-24">
+            <div class="glass-card p-8 rounded-sm text-center md:text-left">
+                <p class="text-gray-500 text-xs font-bold uppercase mb-4">Eficiência Operacional</p>
+                <p class="text-4xl font-bold text-white mb-2">+400%</p>
+                <p class="text-xs text-gray-400">Performance em BigQuery Studio</p>
+            </div>
+            <div class="glass-card p-8 rounded-sm text-center md:text-left">
+                <p class="text-gray-500 text-xs font-bold uppercase mb-4">Redução de TCO</p>
+                <p class="text-4xl font-bold text-white mb-2">-35%</p>
+                <p class="text-xs text-gray-400">Otimização de custos cloud</p>
+            </div>
+            <div class="glass-card p-8 rounded-sm text-center md:text-left">
+                <p class="text-gray-500 text-xs font-bold uppercase mb-4">Decisões Assistidas</p>
+                <p class="text-4xl font-bold text-white mb-2">92%</p>
+                <p class="text-xs text-gray-400">Precisão em modelos de Propensão</p>
+            </div>
+            <div class="glass-card p-8 rounded-sm text-center md:text-left">
+                <p class="text-gray-500 text-xs font-bold uppercase mb-4">Maturidade de IA</p>
+                <p class="text-4xl font-bold text-white mb-2">Tier 1</p>
+                <p class="text-xs text-gray-400">Quadrante de Inovação Estratégica</p>
+            </div>
+        </section>
+
+        <!-- SECTION: STRATEGIC INSIGHTS -->
+        <section id="method" class="mb-24">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="flex-1 space-y-6">
+                    <h2 class="text-3xl font-bold mb-6">A Metodologia do <span class="text-[#c5a059]">Pilar de Autonomia</span></h2>
+                    <p class="text-gray-400 leading-relaxed">
+                        Nossa abordagem unifica o BigQuery ML com a Vertex AI para criar agentes que não apenas analisam, mas executam. Transformamos dados estruturados e multimodais em ativos acionáveis.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex gap-4 p-4 bg-white/5 rounded-lg border border-white/10">
+                            <div class="text-[#c5a059] font-bold text-xl">01</div>
+                            <div>
+                                <h4 class="font-bold">Unificação Multimodal</h4>
+                                <p class="text-sm text-gray-500">Integração de Vector Search para análise semântica de áudio e vídeo.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-4 bg-white/5 rounded-lg border border-white/10">
+                            <div class="text-[#c5a059] font-bold text-xl">02</div>
+                            <div>
+                                <h4 class="font-bold">Agentes de Decisão</h4>
+                                <p class="text-sm text-gray-500">Implementação de fluxos agênticos para monitoramento de KPIs em tempo real.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 w-full">
+                    <div class="chart-container">
+                        <canvas id="efficiencyRadar"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: DATA COMPOSITION -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-24">
+            <div class="glass-card p-10">
+                <h3 class="text-xl font-bold mb-6 text-[#c5a059]">Otimização do Ciclo de Vida</h3>
+                <p class="text-gray-400 text-sm mb-8 italic">Redução de tempo em etapas críticas do projeto.</p>
+                <div class="chart-container !h-64">
+                    <canvas id="lifecycleChart"></canvas>
+                </div>
+            </div>
+            <div class="glass-card p-10">
+                <h3 class="text-xl font-bold mb-6 text-[#c5a059]">Valor Capturado por Fonte</h3>
+                <p class="text-gray-400 text-sm mb-8 italic">Distribuição de inteligência extraída do ecossistema.</p>
+                <div class="chart-container !h-64">
+                    <canvas id="dataValueDonut"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: PROCESS FLOW -->
+        <section class="mb-24 text-center px-4">
+            <h2 class="text-4xl font-bold mb-16 italic">The Enterprise Blueprint</h2>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 items-center max-w-6xl mx-auto">
+                <div class="p-6 bg-white/5 border border-white/10 rounded-lg">
+                    <p class="text-xs text-[#c5a059] mb-2 font-bold uppercase">Ingestão</p>
+                    <p class="text-sm">Pub/Sub & Dataflow</p>
+                </div>
+                <div class="text-gray-600 font-light hidden md:block">━━━━▶</div>
+                <div class="p-6 bg-white/5 border border-white/10 rounded-lg">
+                    <p class="text-xs text-[#c5a059] mb-2 font-bold uppercase">Analytics</p>
+                    <p class="text-sm">BigQuery Studio</p>
+                </div>
+                <div class="text-gray-600 font-light hidden md:block">━━━━▶</div>
+                <div class="p-6 bg-[#c5a059] text-black rounded-lg shadow-xl shadow-[#c5a059]/20 transform scale-110 z-10">
+                    <p class="text-xs font-bold mb-1 uppercase">Agentic AI</p>
+                    <p class="font-bold">Vertex AI + Gemini</p>
+                </div>
+                <div class="text-gray-600 font-light hidden md:block">━━━━▶</div>
+                <div class="p-6 bg-white/5 border border-white/10 rounded-lg">
+                    <p class="text-xs text-[#c5a059] mb-2 font-bold uppercase">Business</p>
+                    <p class="text-sm">Custom API Delivery</p>
+                </div>
+                <div class="text-gray-600 font-light hidden md:block">━━━━▶</div>
+                <div class="p-6 bg-white/5 border border-white/10 rounded-lg">
+                    <p class="text-xs text-[#c5a059] mb-2 font-bold uppercase">Value</p>
+                    <p class="text-sm">ROI Capturado</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: CTA / PROFILE -->
+        <section id="impact" class="bg-white text-black p-12 md:p-20 rounded-sm flex flex-col md:flex-row gap-12 items-center">
+            <div class="flex-1">
+                <h2 class="text-4xl font-bold mb-6">Transforme Dados em <br><span class="text-gray-500 italic">Vantagem Competitiva Irreversível.</span></h2>
+                <p class="text-lg text-gray-700 mb-10 leading-relaxed">
+                    Nossa consultoria entrega arquiteturas de inteligência autônomas, projetadas para o C-Level que exige resultados tangíveis e escalabilidade global.
+                </p>
+                <div class="flex gap-4">
+                    <div class="px-8 py-4 bg-black text-white font-bold uppercase tracking-widest text-xs cursor-pointer hover:bg-gray-800 transition">
+                        Contact Executive Office
+                    </div>
+                </div>
+            </div>
+            <div class="flex-1 border-l border-gray-200 pl-4 md:pl-12">
+                <div class="mb-6">
+                    <h4 class="text-2xl font-bold mb-1">Marco Lucas Casserone</h4>
+                    <p class="text-gray-500 font-medium">Head of Data Strategy & AI</p>
+                </div>
+                <p class="text-gray-600 mb-8 text-sm italic">
+                    "A ciência de dados no Google Cloud não é mais sobre saber o que aconteceu, mas sobre orquestrar o que deve acontecer a seguir."
+                </p>
+                <div class="flex gap-6">
+                    <div class="text-center">
+                        <p class="text-xl font-bold">10+</p>
+                        <p class="text-[10px] uppercase text-gray-400 font-bold">Anos de Exp.</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-xl font-bold">Tier 1</p>
+                        <p class="text-[10px] uppercase text-gray-400 font-bold">Retail Core</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-xl font-bold">Cloud</p>
+                        <p class="text-[10px] uppercase text-gray-400 font-bold">Certified</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-12 border-t border-white/10 text-center text-gray-600 text-xs tracking-widest uppercase px-4">
+        <p>&copy; 2026 Casserone Strategy & Data. Privileged and Confidential Executive Briefing.</p>
+    </footer>
+
+    <script>
+        // Label wrap for Chart.js
+        function formatLabel(str) {
+            if (str.length <= 16) return str;
+            const words = str.split(' ');
+            const lines = [];
+            let current = words[0];
+            for (let i = 1; i < words.length; i++) {
+                if ((current + " " + words[i]).length <= 16) current += " " + words[i];
+                else { lines.push(current); current = words[i]; }
+            }
+            lines.push(current);
+            return lines;
+        }
+
+        const commonTooltip = {
+            backgroundColor: 'rgba(10, 25, 47, 0.95)',
+            titleColor: '#c5a059',
+            borderColor: '#c5a059',
+            borderWidth: 1,
+            padding: 12,
+            callbacks: {
+                title: (items) => {
+                    const label = items[0].chart.data.labels[items[0].dataIndex];
+                    return Array.isArray(label) ? label.join(' ') : label;
+                }
+            }
+        };
+
+        // Radar: Capability Maturity
+        new Chart(document.getElementById('efficiencyRadar'), {
+            type: 'radar',
+            data: {
+                labels: [formatLabel('Precisão de Modelos'), formatLabel('Velocidade de Deploy'), formatLabel('Autonomia Agêntica'), formatLabel('Escalabilidade Cloud'), formatLabel('Eficiência de Custos')],
+                datasets: [{
+                    label: 'Casserone Consulting Solution',
+                    data: [95, 90, 92, 98, 85],
+                    borderColor: '#c5a059',
+                    backgroundColor: 'rgba(197, 160, 89, 0.2)',
+                    borderWidth: 2,
+                    pointBackgroundColor: '#fff'
+                }, {
+                    label: 'Traditional In-House Ops',
+                    data: [60, 45, 10, 75, 50],
+                    borderColor: 'rgba(255,255,255,0.3)',
+                    backgroundColor: 'rgba(255,255,255,0.05)',
+                    borderWidth: 1,
+                    pointBackgroundColor: 'rgba(255,255,255,0.3)'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { labels: { color: '#fff', font: { size: 10 } } }, tooltip: commonTooltip },
+                scales: {
+                    r: {
+                        angleLines: { color: 'rgba(255,255,255,0.1)' },
+                        grid: { color: 'rgba(255,255,255,0.1)' },
+                        pointLabels: { color: '#94a3b8', font: { size: 10 } },
+                        ticks: { display: false }
+                    }
+                }
+            }
+        });
+
+        // Bar: Lifecycle Optimization
+        new Chart(document.getElementById('lifecycleChart'), {
+            type: 'bar',
+            data: {
+                labels: [formatLabel('Preparação de Dados'), formatLabel('Treinamento de ML'), formatLabel('Fine-tuning Gemini'), formatLabel('Prod. Deployment')],
+                datasets: [{
+                    label: 'Redução de Lead Time (%)',
+                    data: [55, 75, 80, 45],
+                    backgroundColor: '#c5a059',
+                    borderRadius: 2
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false }, tooltip: commonTooltip },
+                scales: {
+                    x: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#64748b' } },
+                    y: { grid: { display: false }, ticks: { color: '#94a3b8' } }
+                }
+            }
+        });
+
+        // Donut: Value Distribution
+        new Chart(document.getElementById('dataValueDonut'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Structured (BigQuery)', 'Multimodal (Vector Search)', 'Predictive (Vertex)', 'Real-time (Dataflow)'],
+                datasets: [{
+                    data: [35, 30, 20, 15],
+                    backgroundColor: ['#c5a059', '#8a6d3b', '#4a5568', '#1a202c'],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { position: 'bottom', labels: { color: '#94a3b8', font: { size: 10 } } }, tooltip: commonTooltip }
+            }
+        });
+    </script>
+</body>
+</html>
